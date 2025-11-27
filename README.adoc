@@ -18,6 +18,7 @@ git clone https://github.com/opennms-config-modules/f5.git
 [source, bash]
 ----
 cp ${HOME}/opennms-config-workspace/f5/events/*.xml ${OPENNMS_HOME}/etc/events
+cp ${HOME}/opennms-config-workspace/f5/resource-types.d/*.xml ${OPENNMS_HOME}/etc/resource-types.d
 ----
 
 .Include in eventconf.xml
